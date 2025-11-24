@@ -1,0 +1,8 @@
+----- Passenger
+Passenger ID : [ID]
+First Name : [NAME]
+Last Name : [LAST_NAME] 
+Date of Birth : [DOB]
+Document : [DOCUMENT]
+Nationality : [NATIONALITY]
+Phone Number : [PHONE]

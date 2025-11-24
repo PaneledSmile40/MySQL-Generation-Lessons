@@ -1,0 +1,5 @@
+Come funziona la struttura pagina-blocco
+Blocchi di dati: I dati nel database sono organizzati in blocchi, che sono unità di dimensione fissa e contiguous di memoria, simili a settori di un disco rigido. 
+Pagine: Per migliorare l'efficienza, i blocchi di dati sono raggruppati in pagine, che rappresentano le unità più piccole di I/O tra la memoria principale (RAM) e il disco. 
+Gestione dello spazio: Quando un database ha bisogno di accedere a una porzione di dati, carica l'intera pagina che contiene quei dati dalla RAM al disco. Questo è più efficiente che caricare singoli blocchi di dati. 
+Ottimizzazione delle prestazioni: La struttura pagina-blocco aiuta i database a trovare e accedere ai dati più velocemente, specialmente quando si lavora con grandi quantità di informazioni. 

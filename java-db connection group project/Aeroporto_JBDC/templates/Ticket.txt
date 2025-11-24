@@ -1,0 +1,8 @@
+----- Ticket
+Ticket Number : [TICKET_NO]
+Passenger ID : [PASSENGER_ID]
+Fare Class : [FARE]
+Cabin Classe : [CABIN]
+Seat Number : [SEAT_NO]
+Ticket Price : [CURRENCY] [PRICE] 
+Ticket Status : [STATUS]

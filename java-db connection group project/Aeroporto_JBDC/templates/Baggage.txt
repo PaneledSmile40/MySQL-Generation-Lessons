@@ -1,0 +1,5 @@
+----- Baggage
+Associated Ticket ID : [TICKET_ID]
+Tag Code : [TAG_CODE]
+Weight : [WEIGHT] kg
+Oversize : [OVERSIZE]
